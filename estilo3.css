@@ -1,0 +1,19 @@
+body {
+ background-color: #ff0000;
+}
+p {
+ font-family:'Tahoma';
+ font-size:24px;
+ font-style:bold;
+ text-align:center;
+}
+
+body {
+ background-color: #ff0000;
+}
+p {
+ /* font-family:'Tahoma';
+ font-size:24px; */
+ font-style:inherit;
+ text-align:center;
+}
